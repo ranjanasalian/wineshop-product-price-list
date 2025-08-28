@@ -1,0 +1,28 @@
+html{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.app-container{
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.product-table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  width: 60%;       
+  text-align: left; 
+}
+.product-table th,
+.product-table td{
+  padding: 12px 20px; 
+  border: 1px solid #ddd;
+}
+.product-table th {
+  background: #333;
+  color: white;
+}
